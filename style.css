@@ -1,0 +1,286 @@
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;500;700;800&display=swap');
+
+* {
+  padding:0;
+  margin:0;
+  box-sizing: border-box;
+}
+
+
+:root {
+  Neutral 0: hsl(0, 0%, 100%)
+- Neutral 300: hsl(252, 6%, 83%)
+- Neutral 500: hsl(245, 15%, 58%)
+- Neutral 700: hsl(245, 19%, 35%)
+- Neutral 900: hsl(248, 70%, 10%)
+
+- Orange 500: hsl(7, 88%, 67%)
+- Orange 700: hsl(7, 71%, 60%)
+
+- Gradient (text): hsl(7, 86%, 67%) to hsl(0, 0%, 100%)
+}
+
+body {
+  font-family: "Inconsolata", monospace;
+  background-color: #0D082D;
+}
+
+
+.home-page-1 {
+  display:block;
+  width:100%;
+  min-height: 100vh;
+  background-image: 
+  url("pattern-lines.svg"),
+  url("pattern-circle.svg"),
+  url("pattern-squiggly-line-top.svg"),
+  url("pattern-squiggly-line-bottom-mobile-tablet.svg"),
+  url("background-mobile.png");
+  background-repeat: no-repeat;
+  background-position: center top -80px,
+  left -20px top -30px,
+  right -20px top 10px,
+  left -5px bottom -63px,
+  center top -80px;
+  background-size: 
+  1200px 900px,
+  100px 100px,
+  140px 70px,
+  270px 270px,
+  100% auto;
+}
+
+
+.page-header {
+  display:block;
+  padding-top:25px;
+  color:white;
+  text-align: center;
+  padding-bottom: 35px;
+}
+
+.page-header img {
+  display:block;
+  margin:auto;
+  width:150px;
+  margin-bottom: 30px;
+}
+
+.page-header h1 {
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+.page-header p {
+  font-size: 16px;
+  line-height: 1.4;
+  opacity: 0.8;
+  margin:0 30px;
+}
+
+.ticket-form {
+  display:block;
+  margin-left: 20px;
+  color:white;
+}
+
+
+
+.upload-area {
+  border: 2px dashed #8784a5;
+  border-radius: 12px;
+  padding: 15px;
+  margin-top: 10px;
+  margin-right: 20px;
+  margin-bottom:8px;
+  text-align: center;
+  background-color:#242044;
+}
+
+.upload-area img {
+  background: hsl(245, 19%, 32%);
+  padding: 6px;
+  border-radius: 10px;
+  width:38px;
+  margin-bottom:10px;
+}
+
+.upload-area p {
+  opacity: 0.8;
+}
+
+.upload-info {
+  display:flex;
+  align-items: center;
+  gap:8px;
+  opacity: 0.7;
+  margin-bottom: 30px;
+}
+
+.upload-info img {
+  width:14px;
+}
+
+.upload-info p {
+ font-size: 11px;
+}
+
+.form-group {
+  display:flex;
+  flex-direction: column;
+  margin-right: 20px;
+}
+
+.form-input {
+  background-color: #0D082D;
+  border-radius: 10px;
+  padding:14px;
+  margin-top: 10px;
+  border:1px solid #8784a5;
+  margin-bottom:22px;
+  color:white;
+}
+
+.form-group input {
+  font-size: 14px;
+}
+
+.form-input::placeholder {
+  color:white;
+  opacity: 0.8;
+}
+
+.generate-btn {
+  color: hsl(248, 70%, 10%);
+  background: hsl(7, 88%, 67%);
+  border:none;
+  width:95%;
+  font-size: 16px;
+  border-radius: 10px;
+  margin-bottom: 80px;
+  padding:14px;
+  font-weight: 700;
+  
+  
+}
+
+.ticket-result .logo {
+  padding-top: 25px;
+  display:block;
+  margin:auto;
+  width:120px;
+  margin-bottom: 30px;
+}
+
+.ticket-result h2 {
+  text-align: center;
+  color:white;
+  font-size: 27px;
+  margin:0 20px;
+  margin-bottom:25px;
+}
+
+.paragraph {
+  color:white;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.6;
+  opacity:0.8;
+  margin:0 20px;
+  margin-bottom: 60px;
+}
+
+.ticket {
+  background: url("pattern-ticket.svg") no-repeat center / cover;
+  position: relative;
+  width: 100%;
+  max-width: 330px;
+  aspect-ratio:600/280 ;
+  box-sizing: border-box;
+  margin: 30px auto;
+  padding: 5px;
+  display: flex;
+  align-items:flex-start;
+  text-align: left;
+flex-direction: column;
+}
+
+
+.ticket-user {
+  display:flex;
+  align-items: center;
+  gap:12px;
+  margin-top:auto;
+  padding-bottom: 12px;
+}
+
+.ticket-user img {
+  width: 47px;
+  height: 47px;
+  margin-left: 10px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.ticket-details h3,
+.ticket-details p {
+  margin:0;
+}
+
+.ticket-logo {
+  width:170px;
+  margin-left: 10px;
+  padding-top: 12px;
+}
+
+
+.ticket-data {
+  margin-top:10px;
+  font-size: 13px;
+  color:white;
+  margin-left:45px;
+  opacity: 0.7;
+}
+
+.ticket-number {
+  position: absolute;
+  right:20px;
+  top:50%;
+  transform: translateY(-50%);
+  writing-mode:vertical-rl;
+  font-size: 23px;
+  color:#b5b2c9;
+}
+
+.home-page-2 {
+  display:none;
+  position: relative;
+  width:100%;
+  min-height: 100vh;
+  background-image: 
+  url("pattern-lines.svg"),
+  url("pattern-circle.svg"),
+  url("pattern-squiggly-line-top.svg"),
+  url("pattern-squiggly-line-bottom-mobile-tablet.svg"),
+  url("background-mobile.png");
+  background-repeat: no-repeat;
+  background-position: center top -80px,
+  left -20px top -30px,
+  right -20px top 10px,
+  left -5px bottom -63px,
+  center top -250px;
+  background-size: 
+  1200px 900px,
+  100px 100px,
+  140px 70px,
+  270px 270px,
+  100% auto;
+}
+#avatar {
+  display:none;
+}
+.ticket-result {
+  display:none;
+}

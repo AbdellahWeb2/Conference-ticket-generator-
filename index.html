@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conference ticket generator</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <div class="home-page-1">
+  <header class="page-header">
+    <img src="logo-full.svg" class="logo" alt="Coding Conf">
+    <h1>Your Journey to Coding Conf 2025 Starts Here!</h1>
+    <p>Secure your spot at next year's biggest coding conference.</p>
+  </header>
+  <form class="ticket-form">
+    <label for="avatar">Upload Avatar</label>
+    <div class="upload-area">
+    <label for="avatar" class="upload-label">
+      <img src="icon-upload.svg" class="upload-icon" alt="">
+      <p>Drag and drop or click to upload</p>
+    </label>
+    
+      <input type="file" id="avatar" accept="image/png, image/jpeg">
+       </div>
+       <div class="upload-info">
+         <img src="icon-info.svg" alt="">
+          <p>
+            Upload your photo (JPG or PNG, max size: 500KB).</p>
+       </div>
+        <div class="form-group">
+      <label for="full-name">
+        Full Name
+      </label>
+      <input type="text"
+      id="full-name"
+      class="form-input"
+      placeholder="">
+        </div>
+        <div class="form-group">
+      <label for="email">
+        Email Address 
+      </label>
+      <input type="email"
+      id="email"
+      class="form-input"
+      placeholder="example@gmail.com">
+        </div>
+        <div class="form-group">
+      <label for="github">
+        GitHub Username
+      </label>
+      <input
+      type="text"
+      id="github"
+      class="form-input"
+      placeholder="@yourusername">
+        </div>
+      <button type="submit" class="generate-btn">Generate My Ticket</button>
+  </form>
+  </div>
+  <div class="home-page-2">
+  <section class="ticket-result">
+  <img src="logo-full.svg" class="logo" alt="Coding Conf">
+    <h2>Congrats,<span class="ticket-name"></span>! Your ticket is ready.</h2>
+    <p class="paragraph">We've emailed your ticket to<span></span>and will send updates un the run up to the event.</p>
+    <div class="ticket">
+      <img src="logo-full.svg" class="ticket-logo" alt="Coding Conf">
+      <p class="ticket-data">Jan 31 , 2025 / Austin, TX</p>
+      <div class="ticket-user">
+        <img src="image-avatar.jpg" class="ticket-avatar" alt="Avatar">
+        <div class="ticket-details">
+          <h3 class="ticket-full-name"></h3>
+          <p class="ticket-github"></p>
+        </div>
+      </div>
+      <div class="ticket-number">#01609</div>
+    </div>
+  </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
